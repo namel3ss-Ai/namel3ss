@@ -15,7 +15,7 @@ SECONDARY_ENV = "FX_API_SECONDARY_KEY"
 FORCE_FAIL_ENV = "FX_API_FORCE_FAIL"
 
 PRIMARY_URL = "https://openexchangerates.org/api/latest.json"
-SECONDARY_URL = "https://api.exchangerate.host/latest"
+SECONDARY_URL = "https://allratestoday.com/api/compat/exchangerate-host/latest"
 
 CACHE_TTL_SECONDS = 12 * 60 * 60
 TIMEOUT_SECONDS = 8
